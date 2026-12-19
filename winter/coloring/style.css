@@ -32,6 +32,7 @@ body{
 .pagelabel{
   border:0;background:transparent;font:inherit;font-size:12.5px;font-weight:800;
   color:var(--ink);padding:6px 8px;border-radius:999px;cursor:pointer;white-space:nowrap;
+  max-width:44vw;overflow:hidden;text-overflow:ellipsis;
 }
 .pagelabel:active{background:#f4ece2}
 .helpbtn{
