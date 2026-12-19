@@ -1,5 +1,5 @@
 /* Creepy Cute Coloring Studio - offline cache */
-const CACHE = 'cc-studio-v1';
+const CACHE = 'cc-studio-v2';
 const ASSETS = [
   './', './index.html', './style.css', './app.js', './manifest.webmanifest', './icon.svg',
   './img/p1.png', './mask/m1.png', './thumb/t1.jpg'
@@ -12,7 +12,7 @@ self.addEventListener('install', (e) => {
 self.addEventListener('activate', (e) => {
   e.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(keys.filter((k) => k.startsWith('cc-studio-') && k !== CACHE).map((k) => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
