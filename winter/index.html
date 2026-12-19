@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Creepy Cute Winter - Pick Your Wallpaper</title>
+<meta name="description" content="Twelve free phone wallpapers of the cat and her friendly ghosts in the snow, from Creepy Cute Winter, the cozy horror coloring book. Tap one and it is yours. No email, no account, no sign up.">
+<meta name="theme-color" content="#fffaf1">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Coloring Storybooks">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta property="og:title" content="Creepy Cute Winter - Pick Your Wallpaper">
+<meta property="og:description" content="Twelve free phone wallpapers of the cat and her friendly ghosts in the snow, from Creepy Cute Winter, the cozy horror coloring book. Tap one and it is yours. No email, no account, no sign up.">
+<meta property="og:image" content="hero.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Ccircle%20cx='32'%20cy='32'%20r='32'%20fill='%236b4f8a'/%3E%3C/svg%3E">
+<style>
+  :root{--cream:#fffaf1;--ink:#2e2233;--pink:#6b4f8a;--pink2:#553a70;--accent:#4b3266;--soft:#efe4f7;--s2:#fbe3cd;--s3:#e9e4f5;--s4:#fde9c9}
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:var(--cream);color:var(--ink);font-family:ui-rounded,"SF Pro Rounded","Segoe UI Variable Display","Nunito",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;position:relative}
+  .wrap{position:relative;overflow:hidden}
+  .blobs{position:absolute;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+  .blobs i{position:absolute;border-radius:50%;opacity:.85}
+  .b1{width:clamp(430px,118vw,1150px);height:clamp(430px,118vw,1150px);left:-270px;top:-260px;background:radial-gradient(circle at 42% 42%,var(--soft),var(--cream) 66%)}
+  .b2{width:clamp(380px,104vw,1000px);height:clamp(380px,104vw,1000px);right:-230px;top:130px;background:radial-gradient(circle at 50% 50%,var(--s2),var(--cream) 66%)}
+  .b3{width:clamp(400px,110vw,1050px);height:clamp(400px,110vw,1050px);left:-210px;bottom:90px;background:radial-gradient(circle at 50% 50%,var(--s3),var(--cream) 66%)}
+  .b4{width:clamp(340px,96vw,900px);height:clamp(340px,96vw,900px);right:-190px;bottom:-170px;background:radial-gradient(circle at 50% 50%,var(--s4),var(--cream) 66%)}
+  .wrap > *:not(.blobs){position:relative;z-index:1}
+  .hero{text-align:center;padding:26px 18px 0}
+  .sticker{display:block;width:max-content;margin:0 auto;transform:rotate(-7deg);background:linear-gradient(180deg,var(--pink),var(--pink2));color:#fff;font-weight:900;font-size:clamp(13px,3.4vw,16px);letter-spacing:.14em;text-transform:uppercase;padding:9px 18px;border-radius:999px;box-shadow:0 6px 0 rgba(0,0,0,.12),0 12px 20px rgba(0,0,0,.10)}
+  .hero-art{position:relative;display:block;margin:14px auto 0;max-width:760px}
+  .hero-art img{display:block;width:100%;height:auto;border-radius:26px;box-shadow:0 18px 34px rgba(70,50,40,.14)}
+  .spark{position:absolute;color:var(--pink);font-size:clamp(20px,5vw,30px);opacity:.9}
+  .s1{left:-6px;top:8%;transform:rotate(-12deg)}.s2{right:-4px;top:16%;transform:rotate(14deg)}
+  .s3{left:2%;bottom:12%;color:var(--s3)}.s4{right:2%;bottom:6%;color:var(--s2)}
+  h1{margin:22px 0 0;font-size:clamp(30px,8.4vw,46px);line-height:1.05;letter-spacing:-.01em;font-weight:900}
+  h1 em{font-style:normal;color:var(--pink2);position:relative}
+  .lede{margin:12px auto 0;max-width:34ch;font-size:clamp(15px,4.2vw,18px);line-height:1.5;color:#6b5a52}
+  .pick{padding:26px 14px 8px;max-width:780px;margin:0 auto}
+  .sizebar{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin:0 0 18px;font-size:clamp(13px,3.6vw,15px);color:#6b5a52;font-weight:700}
+  .seg{display:inline-flex;background:#fff;border-radius:999px;padding:4px;box-shadow:0 6px 14px rgba(70,50,40,.10)}
+  .seg button{appearance:none;border:0;background:transparent;color:var(--pink2);font:inherit;font-weight:900;font-size:clamp(13px,3.6vw,15px);padding:8px 16px;border-radius:999px;cursor:pointer;letter-spacing:.02em}
+  .seg button[aria-pressed="true"]{background:var(--pink);color:#fff;box-shadow:0 3px 0 var(--pink2)}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(min-width:620px){.grid{grid-template-columns:1fr 1fr 1fr;gap:18px}}
+  .card{display:block;text-decoration:none;color:inherit;background:#fff;border-radius:22px;padding:10px 10px 12px;box-shadow:0 10px 22px rgba(70,50,40,.10);transition:transform .16s ease,box-shadow .16s ease}
+  .card:active{transform:scale(.97)}
+  .card img{display:block;width:100%;height:auto;border-radius:15px;background:var(--soft)}
+  .nm{display:block;margin:10px 0 0;font-weight:800;font-size:clamp(14px,3.9vw,16px);text-align:center}
+  .get{display:block;width:max-content;margin:9px auto 0;background:var(--pink);color:#fff;font-weight:900;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:8px 18px;border-radius:999px;box-shadow:0 4px 0 var(--pink2)}
+  .how{max-width:34ch;margin:30px auto 0;text-align:center;font-size:clamp(14px,3.9vw,16px);line-height:1.6;color:#6b5a52}
+  .how b{color:var(--ink)}
+  footer{padding:34px 18px 46px;text-align:center}
+  .love{font-weight:900;font-size:clamp(16px,4.4vw,19px);color:var(--pink2)}
+  .sig{margin:6px 0 0;font-size:clamp(14px,3.8vw,16px);color:#6b5a52}
+  .fine{margin:18px auto 0;max-width:30ch;font-size:12.5px;line-height:1.5;color:#a3948c}
+
+  .colorcta{max-width:780px;margin:26px auto 0;padding:0 14px}
+  .colorcard{display:flex;gap:14px;align-items:center;text-decoration:none;color:inherit;background:#fff;border-radius:22px;padding:12px;box-shadow:0 12px 26px rgba(70,50,40,.12);border:2px solid var(--soft)}
+  .colorcard img{display:block;width:104px;height:auto;border-radius:14px;flex:0 0 auto;background:var(--soft)}
+  .colorcopy{text-align:left;min-width:0}
+  .ctag{display:inline-block;background:var(--soft);color:var(--pink2);font-weight:900;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
+  .colorcopy h2{margin:8px 0 0;font-size:clamp(18px,4.8vw,22px);line-height:1.15;font-weight:900}
+  .colorcopy p{margin:6px 0 0;font-size:clamp(13.5px,3.7vw,15px);line-height:1.45;color:#6b5a52}
+  .gobtn{display:inline-block;margin:10px 0 0;background:var(--pink);color:#fff;font-weight:900;font-size:13px;letter-spacing:.05em;text-transform:uppercase;padding:9px 16px;border-radius:999px;box-shadow:0 4px 0 var(--pink2)}
+  @media(max-width:420px){.colorcard{flex-direction:column;text-align:center;gap:10px}.colorcopy{text-align:center}.colorcard img{width:150px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="blobs" aria-hidden="true"><i class="b1"></i><i class="b2"></i><i class="b3"></i><i class="b4"></i></div>
+  <header class="hero">
+    <span class="sticker">A free gift</span>
+    <div class="hero-art">
+      <span class="spark s1" aria-hidden="true">&#10022;</span>
+      <span class="spark s2" aria-hidden="true">&#10022;</span>
+      <span class="spark s3" aria-hidden="true">&#9825;</span>
+      <span class="spark s4" aria-hidden="true">&#10022;</span>
+      <img src="hero.png" width="1100" height="620" alt="The fluffy white cat and her friendly ghosts in a winter scene">
+    </div>
+    <h1>Pick your <em>winter wallpaper</em>!</h1>
+    <p class="lede">Twelve winter pictures of the cat and her friendly ghosts. Tell us your phone, tap the one you like, and it is yours.</p>
+  </header>
+  <section class="colorcta">
+    <a class="colorcard" href="/winter/coloring/">
+      <img src="color-preview.jpg" width="420" height="543" alt="One of the winter pictures colored in on a tablet">
+      <div class="colorcopy">
+        <span class="ctag">Inside this book</span>
+        <h2>Color the same pictures</h2>
+        <p>All 54 pictures from this book open on your phone or tablet and you color them with your finger. Tap an area to fill it, pinch to zoom, then save the picture. No app to install, no account, no email.</p>
+        <span class="gobtn">Open the coloring page</span>
+      </div>
+    </a>
+  </section>
+
+
+
+  <section class="pick">
+    <div class="sizebar">
+      <span>My phone is an</span>
+      <div class="seg" role="group" aria-label="Which phone do you have">
+        <button type="button" data-size="iphone" aria-pressed="true">iPhone</button>
+        <button type="button" data-size="android" aria-pressed="false">Android</button>
+      </div>
+    </div>
+
+    <div class="grid" id="grid">
+      <a class="card" href="01-fireplace.jpg" download="creepycute-winter-01-fireplace-iphone.jpg" data-base="01-fireplace" data-ihref="01-fireplace.jpg" data-ahref="01-fireplace-android.jpg">
+        <img src="t-01-01-fireplace.jpg" width="340" height="425" loading="lazy" alt="01 Fireplace">
+        <span class="nm">01 Fireplace</span><span class="get">Get it</span>
+      </a>
+      <a class="card" href="02-snow-scarf.jpg" download="creepycute-winter-02-snow-scarf-iphone.jpg" data-base="02-snow-scarf" data-ihref="02-snow-scarf.jpg" data-ahref="02-snow-scarf-android.jpg">
+        <img src="t-02-02-snow-scarf.jpg" width="340" height="425" loading="lazy" alt="02 Snow Scarf">
+        <span class="nm">02 Snow Scarf</span><span class="get">Get it</span>
+      </a>
+      <a class="card" href="03-ice-skating.jpg" download="creepycute-winter-03-ice-skating-iphone.jpg" data-base="03-ice-skating" data-ihref="03-ice-skating.jpg" data-ahref="03-ice-skating-android.jpg">
+        <img src="t-03-03-ice-skating.jpg" width="340" height="425" loading="lazy" alt="03 Ice Skating">
+        <span class="nm">03 Ice Skating</span><span class="get">Get it</span>
+      </a>
+      <a class="card" href="04-window-moon.jpg" download="creepycute-winter-04-window-moon-iphone.jpg" data-base="04-window-moon" data-ihref="04-window-moon.jpg" data-ahref="04-window-moon-android.jpg">
+        <img src="t-04-04-window-moon.jpg" width="340" height="425" loading="lazy" alt="04 Window Moon">
+        <span class="nm">04 Window Moon</span><span class="get">Get it</span>
+      </a>
+      <a class="card" href="05-snowman.jpg" download="creepycute-winter-05-snowman-iphone.jpg" data-base="05-snowman" data-ihref="05-snowman.jpg" data-ahref="05-snowman-android.jpg">
+        <img src="t-05-05-snowman.jpg" width="340" height="425" loading="lazy" alt="05 Snowman">
+        <span class="nm">05 Snowman</span><span class="get">Get it</span>
+      </a>
+      <a class="card" href="06-bedtime.jpg" download="creepycute-winter-06-bedtime-iphone.jpg" data-base="06-bedtime" data-ihref="06-bedtime.jpg" data-ahref="06-bedtime-android.jpg">
+        <img src="t-06-06-bedtime.jpg" width="340" height="425" loading="lazy" alt="06 Bedtime">
+        <span class="nm">06 Bedtime</span><span class="get">Get it</span>
+      </a>
+      <a class="card" href="07-lantern-forest.jpg" download="creepycute-winter-07-lantern-forest-iphone.jpg" data-base="07-lantern-forest" data-ihref="07-lantern-forest.jpg" data-ahref="07-lantern-forest-android.jpg">
+        <img src="t-07-07-lantern-forest.jpg" width="340" height="425" loading="lazy" alt="07 Lantern Forest">
+        <span class="nm">07 Lantern Forest</span><span class="get">Get it</span>
+      </a>
+      <a class="card" href="08-cocoa.jpg" download="creepycute-winter-08-cocoa-iphone.jpg" data-base="08-cocoa" data-ihref="08-cocoa.jpg" data-ahref="08-cocoa-android.jpg">
+        <img src="t-08-08-cocoa.jpg" width="340" height="425" loading="lazy" alt="08 Cocoa">
+        <span class="nm">08 Cocoa</span><span class="get">Get it</span>
+      </a>
+      <a class="card" href="09-sledge.jpg" download="creepycute-winter-09-sledge-iphone.jpg" data-base="09-sledge" data-ihref="09-sledge.jpg" data-ahref="09-sledge-android.jpg">
+        <img src="t-09-09-sledge.jpg" width="340" height="425" loading="lazy" alt="09 Sledge">
+        <span class="nm">09 Sledge</span><span class="get">Get it</span>
+      </a>
+      <a class="card" href="10-stars.jpg" download="creepycute-winter-10-stars-iphone.jpg" data-base="10-stars" data-ihref="10-stars.jpg" data-ahref="10-stars-android.jpg">
+        <img src="t-10-10-stars.jpg" width="340" height="425" loading="lazy" alt="10 Stars">
+        <span class="nm">10 Stars</span><span class="get">Get it</span>
+      </a>
+      <a class="card" href="11-mittens.jpg" download="creepycute-winter-11-mittens-iphone.jpg" data-base="11-mittens" data-ihref="11-mittens.jpg" data-ahref="11-mittens-android.jpg">
+        <img src="t-11-11-mittens.jpg" width="340" height="425" loading="lazy" alt="11 Mittens">
+        <span class="nm">11 Mittens</span><span class="get">Get it</span>
+      </a>
+      <a class="card" href="12-asleep-circle.jpg" download="creepycute-winter-12-asleep-circle-iphone.jpg" data-base="12-asleep-circle" data-ihref="12-asleep-circle.jpg" data-ahref="12-asleep-circle-android.jpg">
+        <img src="t-12-12-asleep-circle.jpg" width="340" height="425" loading="lazy" alt="12 Asleep Circle">
+        <span class="nm">12 Asleep Circle</span><span class="get">Get it</span>
+      </a>
+    </div>
+  </section>
+
+  <p class="how">Save the picture, then set it as your wallpaper. <b>That is all.</b></p>
+
+  <footer>
+    <p class="love">With love, Kareem Elgamal</p>
+    <p class="sig">Made for the readers of the book.</p>
+    <p class="fine">Free to keep. Please do not sell them.</p>
+  </footer>
+</div>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){})})}</script>
+</body>
+</html>
+<script>
+(function(){
+  var cards = [].slice.call(document.querySelectorAll('a.card'));
+  var btns  = [].slice.call(document.querySelectorAll('.seg button'));
+  function apply(size){
+    cards.forEach(function(a){
+      var base = a.getAttribute('data-base');
+      a.setAttribute('href', (size === 'android' ? a.getAttribute('data-ahref') : a.getAttribute('data-ihref')));
+      a.setAttribute('download', 'creepycute-' + base + '-' + size + '.jpg');
+    });
+    btns.forEach(function(b){
+      b.setAttribute('aria-pressed', b.getAttribute('data-size') === size ? 'true' : 'false');
+    });
+    try { localStorage.setItem('creepycute-size', size); } catch(e) {}
+  }
+  btns.forEach(function(b){
+    b.addEventListener('click', function(){ apply(b.getAttribute('data-size')); });
+  });
+  var size = /android/i.test(navigator.userAgent) ? 'android' : 'iphone';
+  try { var saved = localStorage.getItem('creepycute-size'); if (saved) size = saved; } catch(e) {}
+  apply(size);
+})();
+</script>
