@@ -1,5 +1,5 @@
 /* Creepy Cute Coloring Studio - offline cache */
-const CACHE = 'cc-winter-v2';
+const CACHE = 'cc-winter-v3';
 const ASSETS = [
   './', './index.html', './style.css', './app.js', './manifest.webmanifest', './icon.svg',
   './img/p1.png', './mask/m1.png', './thumb/t1.jpg'
