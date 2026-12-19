@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coloring Storybooks - coloring books by Kareem Elgamal</title>
+<meta name="description" content="The coloring books of Kareem Elgamal: fables and cozy stories told one picture at a time. See what is on Amazon and what is coming next.">
+<meta name="theme-color" content="#fffaf1">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Coloring Storybooks">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta property="og:title" content="Coloring Storybooks">
+<meta property="og:description" content="Fables and cozy stories told one picture at a time.">
+<meta property="og:image" content="covers/tortoise.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='14'%20fill='%236b4f8a'/%3E%3Ccircle%20cx='32'%20cy='28'%20r='11'%20fill='%23fffaf1'/%3E%3Cpath%20d='M18%2046c4-7%2010-10%2014-10s10%203%2014%2010'%20stroke='%23fffaf1'%20stroke-width='5'%20fill='none'%20stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --cream:#fffaf1; --ink:#2e2233; --muted:#6b5a52; --purple:#6b4f8a; --purple-d:#553a70;
+    --pink:#ff7bac; --soft:#efe4f7; --line:#efe2d4; --card:#fff;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--cream);color:var(--ink);
+    font-family:ui-rounded,"SF Pro Rounded","Segoe UI Variable Display","Nunito",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+    -webkit-font-smoothing:antialiased;line-height:1.5;
+  }
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:26px 16px 60px}
+  header.top{text-align:center;padding:10px 0 6px}
+  .kicker{
+    display:inline-block;background:linear-gradient(180deg,var(--purple),var(--purple-d));color:#fff;
+    font-weight:900;font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+    padding:8px 16px;border-radius:999px;box-shadow:0 6px 0 rgba(0,0,0,.10);
+  }
+  h1{margin:16px 0 0;font-size:clamp(28px,7vw,44px);line-height:1.06;letter-spacing:-.01em;font-weight:900}
+  .lede{margin:10px auto 0;max-width:46ch;color:var(--muted);font-size:clamp(15px,4vw,17px)}
+
+  h2.section{
+    margin:34px 0 14px;font-size:clamp(15px,4vw,18px);font-weight:900;letter-spacing:.02em;
+    text-transform:uppercase;color:var(--purple-d);display:flex;align-items:center;gap:10px;
+  }
+  h2.section::after{content:"";flex:1;height:1px;background:var(--line)}
+
+  .grid{display:grid;grid-template-columns:1fr;gap:16px}
+  @media(min-width:560px){.grid{grid-template-columns:1fr 1fr}}
+  @media(min-width:900px){.grid{grid-template-columns:1fr 1fr 1fr}}
+
+  .book{
+    display:flex;flex-direction:column;background:var(--card);border-radius:20px;padding:12px;
+    box-shadow:0 10px 24px rgba(70,50,40,.10);border:1px solid #f3e8db;
+  }
+  .coverwrap{position:relative;border-radius:14px;overflow:hidden;background:var(--soft)}
+  .coverwrap img{display:block;width:100%;height:auto}
+  .chip{
+    position:absolute;bottom:8px;left:8px;font-size:11px;font-weight:900;letter-spacing:.06em;
+    text-transform:uppercase;padding:5px 10px;border-radius:999px;color:#fff;background:var(--purple);
+  }
+  .chip.soon{background:#8a7a72}
+  .book h3{margin:12px 2px 0;font-size:19px;font-weight:900;line-height:1.2}
+  .sub{margin:3px 2px 0;font-size:13.5px;color:var(--purple-d);font-weight:800}
+  .ages{margin:8px 2px 0;font-size:12.5px;font-weight:800;color:var(--muted)}
+  .blurb{margin:8px 2px 0;font-size:14px;color:var(--muted)}
+  .price{margin:10px 2px 0;font-size:14px;font-weight:900;color:var(--ink)}
+  .acts{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 2px}
+  .btn{
+    display:inline-block;text-decoration:none;font-weight:900;font-size:14px;padding:11px 16px;
+    border-radius:999px;text-align:center;flex:1 1 auto;
+  }
+  .btn.buy{background:var(--pink);color:#fff;box-shadow:0 4px 0 #d95f92}
+  .btn.buy:active{transform:translateY(2px);box-shadow:0 2px 0 #d95f92}
+  .btn.ghost{background:var(--soft);color:var(--purple-d);border:1px solid #e3d3f2}
+  .btn.ghost:active{transform:translateY(1px)}
+  .soonnote{margin:12px 2px 0;font-size:13px;font-weight:800;color:#8a7a72}
+
+  footer{margin-top:44px;text-align:center;color:var(--muted);font-size:13.5px;line-height:1.6}
+  footer b{color:var(--ink)}
+  .fine{margin:14px auto 0;max-width:44ch;font-size:12px;color:#a3948c}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <span class="kicker">Coloring Storybooks</span>
+    <h1>Stories you color in</h1>
+    <p class="lede">Fables and cozy stories, one picture at a time. Each book is a story told in pictures, with a line of the story under every page for you to color.</p>
+  </header>
+
+  <h2 class="section">On Amazon now</h2>
+  <div class="grid">
+    <article class="book">
+      <div class="coverwrap">
+        <span class="chip">On Amazon</span>
+        <img src="covers/tortoise.jpg" width="520" height="672" alt="Cover of The Tortoise and the Hare, a coloring storybook" loading="lazy">
+      </div>
+      <h3>The Tortoise and the Hare</h3>
+      <p class="sub">A Coloring Storybook for Kids Ages 3&ndash;7</p>
+      <p class="ages">Ages 3&ndash;7 &middot; Paperback</p>
+      <p class="blurb">The old fable of the slow tortoise and the speedy hare, told as a coloring book: a picture to color on every page, with the story underneath.</p>
+      <p class="price">$12.99 paperback</p>
+      <div class="acts">
+        <a class="btn buy" href="https://www.amazon.com/dp/B0HWX2VGT2" target="_blank" rel="noopener">View on Amazon</a>
+      </div>
+    </article>
+
+    <article class="book">
+      <div class="coverwrap">
+        <span class="chip">On Amazon</span>
+        <img src="covers/lion.jpg" width="520" height="672" alt="Cover of The Lion and the Mouse, a coloring storybook" loading="lazy">
+      </div>
+      <h3>The Lion and the Mouse</h3>
+      <p class="sub">A Coloring Storybook for Kids Ages 3&ndash;7</p>
+      <p class="ages">Ages 3&ndash;7 &middot; Paperback</p>
+      <p class="blurb">A small mouse helps a big lion, told as a coloring book: a picture to color on every page, with the story underneath.</p>
+      <p class="price">$12.99 paperback</p>
+      <div class="acts">
+        <a class="btn buy" href="https://www.amazon.com/dp/B0HWY5JRT7" target="_blank" rel="noopener">View on Amazon</a>
+      </div>
+    </article>
+  </div>
+
+  <h2 class="section">Coming next</h2>
+  <div class="grid">
+    <article class="book">
+      <div class="coverwrap">
+        <span class="chip soon">Coming soon</span>
+        <img src="covers/creepy.jpg" width="520" height="673" alt="Cover of Creepy Cute, a cozy horror coloring book" loading="lazy">
+      </div>
+      <h3>Creepy Cute</h3>
+      <p class="sub">A Cozy Horror Coloring Book for Adults and Teens</p>
+      <p class="ages">Ages 12+ &middot; Paperback</p>
+      <p class="blurb">A small cat, a crooked old house and a household of friendly ghosts. Big bold outlines, one picture on every sheet, and a story line under each one.</p>
+      <div class="acts">
+        <a class="btn ghost" href="/coloring/">Color the pictures</a>
+        <a class="btn ghost" href="/creepy-cute/">Wallpapers</a>
+      </div>
+      <p class="soonnote">Not on Amazon yet.</p>
+    </article>
+
+    <article class="book">
+      <div class="coverwrap">
+        <span class="chip soon">Coming soon</span>
+        <img src="covers/tails.jpg" width="520" height="679" alt="Cover of Tea, Toast and Tails" loading="lazy">
+      </div>
+      <h3>Tea, Toast &amp; Tails</h3>
+      <p class="sub">A Cozy Coloring Book for Adults and Kids</p>
+      <p class="ages">All ages &middot; Paperback</p>
+      <p class="blurb">A bear, a rabbit and a cat at home together: baking, tea and quiet afternoons, with a story line under every picture.</p>
+      <p class="soonnote">Not on Amazon yet.</p>
+    </article>
+
+    <article class="book">
+      <div class="coverwrap">
+        <span class="chip soon">Coming soon</span>
+        <img src="covers/cozy.jpg" width="520" height="679" alt="Cover of Cozy Days Out" loading="lazy">
+      </div>
+      <h3>Cozy Days Out</h3>
+      <p class="sub">Tea, Toast &amp; Tails, Book 2</p>
+      <p class="ages">All ages &middot; Paperback</p>
+      <p class="blurb">The same three friends step outside: markets, gardens and days out, one picture to a sheet with the story underneath.</p>
+      <p class="soonnote">Not on Amazon yet.</p>
+    </article>
+
+    <article class="book">
+      <div class="coverwrap">
+        <span class="chip soon">Coming soon</span>
+        <img src="covers/fox.jpg" width="520" height="679" alt="Cover of The Fox and the Grapes" loading="lazy">
+      </div>
+      <h3>The Fox and the Grapes</h3>
+      <p class="sub">A Coloring Storybook</p>
+      <p class="ages">Ages 3&ndash;7 &middot; Paperback</p>
+      <p class="blurb">The fox, the grapes and the lesson about pretending you did not want them anyway, told in pictures to color.</p>
+      <div class="acts">
+        <a class="btn ghost" href="/fox/">Wallpapers</a>
+      </div>
+      <p class="soonnote">Not on Amazon yet.</p>
+    </article>
+
+    <article class="book">
+      <div class="coverwrap">
+        <span class="chip soon">Coming soon</span>
+        <img src="covers/crow.jpg" width="520" height="679" alt="Cover of The Crow and the Pitcher" loading="lazy">
+      </div>
+      <h3>The Crow and the Pitcher</h3>
+      <p class="sub">A Coloring Storybook</p>
+      <p class="ages">Ages 3&ndash;7 &middot; Paperback</p>
+      <p class="blurb">A thirsty crow works out how to reach the water, one picture at a time, with the story under each page.</p>
+      <div class="acts">
+        <a class="btn ghost" href="/crow/">Wallpapers</a>
+      </div>
+      <p class="soonnote">Not on Amazon yet.</p>
+    </article>
+  </div>
+
+  <footer>
+    <p><b>Coloring Storybooks</b> by Kareem Elgamal</p>
+    <p>Every book comes with a gift: scan the code on the back cover for phone wallpapers of the characters.</p>
+    <p class="fine">Prices and availability are set by Amazon and can change. Buy buttons open the book's Amazon page in a new tab.</p>
+  </footer>
+</div>
+</body>
+</html>
