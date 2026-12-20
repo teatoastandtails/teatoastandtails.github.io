@@ -1,10 +1,10 @@
 /* Coloring Storybooks - offline shell */
-const CACHE = 'cs-site-v1';
+const CACHE = 'cs-site-v2';
 const SHELL = [
   '/', '/books/', '/creepy-cute/', '/coloring/',
   '/manifest.webmanifest', '/icon-192.png', '/icon-512.png',
   '/books/covers/tortoise.jpg', '/books/covers/lion.jpg',
-  '/books/covers/creepy.jpg', '/books/covers/tails.jpg',
+  '/books/covers/creepy.jpg', '/books/covers/tails.jpg', '/books/covers/winter.jpg',
   '/books/covers/cozy.jpg', '/books/covers/fox.jpg', '/books/covers/crow.jpg'
 ];
 

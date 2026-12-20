@@ -55,7 +55,8 @@
   .coverwrap{position:relative;border-radius:14px;overflow:hidden;background:var(--soft)}
   .coverwrap img{display:block;width:100%;height:auto}
   .chip{
-    position:absolute;bottom:8px;left:8px;font-size:11px;font-weight:900;letter-spacing:.06em;
+    display:inline-block;align-self:flex-start;margin:0 0 9px 2px;
+    font-size:11px;font-weight:900;letter-spacing:.06em;
     text-transform:uppercase;padding:5px 10px;border-radius:999px;color:#fff;background:var(--purple);
   }
   .chip.soon{background:#8a7a72}
@@ -71,6 +72,7 @@
   }
   .btn.buy{background:var(--pink);color:#fff;box-shadow:0 4px 0 #d95f92}
   .btn.buy:active{transform:translateY(2px);box-shadow:0 2px 0 #d95f92}
+  .btn.buy[aria-disabled]{background:#cfc2cb;box-shadow:0 4px 0 #b6a7b1;pointer-events:none}
   .btn.ghost{background:var(--soft);color:var(--purple-d);border:1px solid #e3d3f2}
   .btn.ghost:active{transform:translateY(1px)}
   .soonnote{margin:12px 2px 0;font-size:13px;font-weight:800;color:#8a7a72}
@@ -82,6 +84,21 @@
 </head>
 <body>
 <div class="wrap">
+
+  <!--
+    AMAZON LINKS
+    A book with no Amazon link yet has a grey button like this:
+
+      <a class="btn buy" href="#" aria-disabled="true" data-amazon="">Coming soon on Amazon</a>
+
+    To put a book's link live, paste the product URL between the quotes of data-amazon:
+
+      data-amazon="https://www.amazon.com/dp/XXXXXXXXXX"
+
+    The button then turns into "View on Amazon" on its own and the note under it disappears.
+    Nothing else on the page has to change.
+  -->
+
   <header class="top">
     <span class="kicker">Coloring Storybooks</span>
     <h1>Stories you color in</h1>
@@ -91,8 +108,8 @@
   <h2 class="section">On Amazon now</h2>
   <div class="grid">
     <article class="book">
+      <span class="chip">On Amazon</span>
       <div class="coverwrap">
-        <span class="chip">On Amazon</span>
         <img src="covers/lion.jpg" width="520" height="672" alt="Cover of The Lion and the Mouse, a coloring storybook" loading="lazy">
       </div>
       <h3>The Lion and the Mouse</h3>
@@ -105,8 +122,8 @@
       </div>
     </article>
     <article class="book">
+      <span class="chip">On Amazon</span>
       <div class="coverwrap">
-        <span class="chip">On Amazon</span>
         <img src="covers/tortoise.jpg" width="520" height="672" alt="Cover of The Tortoise and the Hare, a coloring storybook" loading="lazy">
       </div>
       <h3>The Tortoise and the Hare</h3>
@@ -118,53 +135,76 @@
         <a class="btn buy" href="https://www.amazon.com/dp/B0HWX2VGT2" target="_blank" rel="noopener">View on Amazon</a>
       </div>
     </article>
-  </div>
-
-  <h2 class="section">Coming next</h2>
-  <div class="grid">
     <article class="book">
+      <span class="chip">On Amazon</span>
       <div class="coverwrap">
-        <span class="chip soon">Coming soon</span>
         <img src="covers/creepy.jpg" width="520" height="673" alt="Cover of Creepy Cute, a cozy horror coloring book" loading="lazy">
       </div>
       <h3>Creepy Cute</h3>
       <p class="sub">A Cozy Horror Coloring Book for Adults and Teens</p>
       <p class="ages">Ages 12+ &middot; Paperback</p>
       <p class="blurb">A small cat, a crooked old house and a household of friendly ghosts. Big bold outlines, one picture on every sheet, and a story line under each one.</p>
+      <p class="price">$9.99 paperback</p>
       <div class="acts">
+        <a class="btn buy" href="#" aria-disabled="true" data-amazon="">Amazon link coming soon</a>
         <a class="btn ghost" href="/coloring/">Color the pictures</a>
         <a class="btn ghost" href="/creepy-cute/">Wallpapers</a>
       </div>
-      <p class="soonnote">Not on Amazon yet.</p>
+      <p class="soonnote">New on Amazon &mdash; the product page can take up to 72 hours to appear.</p>
     </article>
-
     <article class="book">
+      <span class="chip">On Amazon</span>
       <div class="coverwrap">
-        <span class="chip soon">Coming soon</span>
         <img src="covers/tails.jpg" width="520" height="679" alt="Cover of Tea, Toast and Tails" loading="lazy">
       </div>
       <h3>Tea, Toast &amp; Tails</h3>
-      <p class="sub">A Cozy Coloring Book for Adults and Kids</p>
+      <p class="sub">Book 1 &middot; A Cozy Coloring Book for Adults and Kids</p>
       <p class="ages">All ages &middot; Paperback</p>
       <p class="blurb">A bear, a rabbit and a cat at home together: baking, tea and quiet afternoons, with a story line under every picture.</p>
-      <p class="soonnote">Not on Amazon yet.</p>
+      <p class="price">$9.99 paperback</p>
+      <div class="acts">
+        <a class="btn buy" href="#" aria-disabled="true" data-amazon="">Amazon link coming soon</a>
+        <a class="btn ghost" href="/">Wallpapers</a>
+      </div>
+      <p class="soonnote">New on Amazon &mdash; the product page can take up to 72 hours to appear.</p>
     </article>
+  </div>
 
+  <h2 class="section">Coming next</h2>
+  <div class="grid">
     <article class="book">
+      <span class="chip soon">Coming soon</span>
       <div class="coverwrap">
-        <span class="chip soon">Coming soon</span>
         <img src="covers/cozy.jpg" width="520" height="679" alt="Cover of Cozy Days Out" loading="lazy">
       </div>
       <h3>Cozy Days Out</h3>
       <p class="sub">Tea, Toast &amp; Tails, Book 2</p>
       <p class="ages">All ages &middot; Paperback</p>
       <p class="blurb">The same three friends step outside: markets, gardens and days out, one picture to a sheet with the story underneath.</p>
-      <p class="soonnote">Not on Amazon yet.</p>
+      <div class="acts">
+        <a class="btn buy" href="#" aria-disabled="true" data-amazon="">Coming soon on Amazon</a>
+      </div>
     </article>
 
     <article class="book">
+      <span class="chip soon">Coming soon</span>
       <div class="coverwrap">
-        <span class="chip soon">Coming soon</span>
+        <img src="covers/winter.jpg" width="520" height="673" alt="Cover of Creepy Cute Winter, a cozy winter coloring book" loading="lazy">
+      </div>
+      <h3>Creepy Cute Winter</h3>
+      <p class="sub">A Cozy Winter Coloring Book for Adults and Teens</p>
+      <p class="ages">Ages 12+ &middot; Paperback</p>
+      <p class="blurb">The cat and her friendly ghosts all winter long: knitted blankets by the fire, snowmen and skating, one big picture on every sheet with a story line under it.</p>
+      <div class="acts">
+        <a class="btn buy" href="#" aria-disabled="true" data-amazon="">Coming soon on Amazon</a>
+        <a class="btn ghost" href="/winter/">Wallpapers</a>
+        <a class="btn ghost" href="/winter/coloring/">Color the pictures</a>
+      </div>
+    </article>
+
+    <article class="book">
+      <span class="chip soon">Coming soon</span>
+      <div class="coverwrap">
         <img src="covers/fox.jpg" width="520" height="679" alt="Cover of The Fox and the Grapes" loading="lazy">
       </div>
       <h3>The Fox and the Grapes</h3>
@@ -172,14 +212,14 @@
       <p class="ages">Ages 3&ndash;7 &middot; Paperback</p>
       <p class="blurb">The fox, the grapes and the lesson about pretending you did not want them anyway, told in pictures to color.</p>
       <div class="acts">
+        <a class="btn buy" href="#" aria-disabled="true" data-amazon="">Coming soon on Amazon</a>
         <a class="btn ghost" href="/fox/">Wallpapers</a>
       </div>
-      <p class="soonnote">Not on Amazon yet.</p>
     </article>
 
     <article class="book">
+      <span class="chip soon">Coming soon</span>
       <div class="coverwrap">
-        <span class="chip soon">Coming soon</span>
         <img src="covers/crow.jpg" width="520" height="679" alt="Cover of The Crow and the Pitcher" loading="lazy">
       </div>
       <h3>The Crow and the Pitcher</h3>
@@ -187,9 +227,9 @@
       <p class="ages">Ages 3&ndash;7 &middot; Paperback</p>
       <p class="blurb">A thirsty crow works out how to reach the water, one picture at a time, with the story under each page.</p>
       <div class="acts">
+        <a class="btn buy" href="#" aria-disabled="true" data-amazon="">Coming soon on Amazon</a>
         <a class="btn ghost" href="/crow/">Wallpapers</a>
       </div>
-      <p class="soonnote">Not on Amazon yet.</p>
     </article>
   </div>
 
@@ -199,6 +239,21 @@
     <p class="fine">Prices and availability are set by Amazon and can change. Buy buttons open the book's Amazon page in a new tab.</p>
   </footer>
 </div>
-<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){})})}</script>
+<script>
+/* Amazon links: a button whose data-amazon holds a URL becomes "View on Amazon".
+   Empty data-amazon keeps the grey placeholder and its note. */
+document.querySelectorAll('[data-amazon]').forEach(function(a){
+  var url = a.getAttribute('data-amazon').trim();
+  if (!url) return;
+  a.setAttribute('href', url);
+  a.setAttribute('target', '_blank');
+  a.setAttribute('rel', 'noopener');
+  a.removeAttribute('aria-disabled');
+  a.textContent = 'View on Amazon';
+  var note = a.closest('.book') && a.closest('.book').querySelector('.soonnote');
+  if (note) note.remove();
+});
+if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){})})}
+</script>
 </body>
 </html>
