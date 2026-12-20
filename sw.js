@@ -1,5 +1,5 @@
 /* Coloring Storybooks - offline shell */
-const CACHE = 'cs-site-v2';
+const CACHE = 'cs-site-v3';
 const SHELL = [
   '/', '/books/', '/creepy-cute/', '/coloring/',
   '/manifest.webmanifest', '/icon-192.png', '/icon-512.png',
@@ -23,8 +23,21 @@ self.addEventListener('fetch', (e) => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== location.origin) return;
-  if (url.pathname.startsWith('/coloring/')) return;   // the coloring app runs its own worker
+  if (url.pathname.startsWith('/coloring/')) return; // the coloring app runs its own worker
 
+  // Page navigations: network-first, cache only as the offline fallback.
+  if (req.mode === 'navigate') {
+    e.respondWith(fetch(req).then((res) => {
+      if (res && res.ok && res.type === 'basic') {
+        const copy = res.clone();
+        caches.open(CACHE).then((c) => c.put(req, copy));
+      }
+      return res;
+    }).catch(() => caches.match(req, { ignoreSearch: true }).then((hit) => hit || caches.match('/books/'))));
+    return;
+  }
+
+  // Static assets: cache-first, then network (and keep a copy).
   e.respondWith(caches.match(req, { ignoreSearch: true }).then((hit) => {
     if (hit) return hit;
     return fetch(req).then((res) => {
