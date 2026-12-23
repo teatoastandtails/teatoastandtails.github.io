@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Coloring Storybooks - coloring books by Kareem Elgamal</title>
-<meta name="description" content="The coloring books of Kareem Elgamal: fables and cozy stories told one picture at a time. See what is on Amazon and what is coming next.">
+<meta name="description" content="The coloring books of Kareem Elgamal: fables and cozy stories told one picture at a time. See what is on Amazon, print a free page, and see what is coming next.">
 <meta name="theme-color" content="#fffaf1">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="apple-touch-icon" href="/icon-180.png">
@@ -77,6 +77,22 @@
   .btn.ghost:active{transform:translateY(1px)}
   .soonnote{margin:12px 2px 0;font-size:13px;font-weight:800;color:#8a7a72}
 
+
+  .heroacts{display:flex;justify-content:center;gap:10px;margin:20px 0 0}
+  .heroacts .btn{flex:0 1 auto}
+  .freebox{background:var(--card);border:1px solid #f3e8db;border-radius:20px;padding:16px;box-shadow:0 10px 24px rgba(70,50,40,.10)}
+  .freeintro{margin:0 2px 16px;font-size:14.5px;color:var(--muted)}
+  .freegrid{display:grid;grid-template-columns:1fr;gap:18px}
+  @media(min-width:560px){.freegrid{grid-template-columns:1fr 1fr}}
+  @media(min-width:900px){.freegrid{grid-template-columns:1fr 1fr 1fr}}
+  .freecard{display:flex;flex-direction:column}
+  .freecard .preview{display:block;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#fff}
+  .freecard img{display:block;width:100%;height:auto}
+  .freecard h3{margin:12px 2px 0;font-size:17px;font-weight:900}
+  .freenote{margin:6px 2px 0;font-size:13.5px;color:var(--muted)}
+  .freecard .acts{margin-top:auto;padding-top:12px}
+  .freetip{margin:16px 2px 0;font-size:12.5px;color:#8a7a72}
+
   footer{margin-top:44px;text-align:center;color:var(--muted);font-size:13.5px;line-height:1.6}
   footer b{color:var(--ink)}
   .fine{margin:14px auto 0;max-width:44ch;font-size:12px;color:#a3948c}
@@ -103,6 +119,9 @@
     <span class="kicker">Coloring Storybooks</span>
     <h1>Stories you color in</h1>
     <p class="lede">Fables and cozy stories, one picture at a time. Each book is a story told in pictures, with a line of the story under every page for you to color.</p>
+    <div class="heroacts">
+      <a class="btn buy" href="#free-pages">Print a free page</a>
+    </div>
   </header>
 
   <h2 class="section">On Amazon now</h2>
@@ -166,6 +185,47 @@
         <a class="btn ghost" href="/">Wallpapers</a>
       </div>
     </article>
+  </div>
+
+  <h2 class="section" id="free-pages">Free coloring pages</h2>
+  <div class="freebox">
+    <p class="freeintro">Three pages to print at home, one from each book. 8.5 &times; 11 inches, black and white, ready for crayons or markers. No email, no sign up: tap a page and the PDF downloads.</p>
+    <div class="freegrid">
+    <article class="freecard">
+      <a class="preview" href="free/creepy-cute-free-coloring-page.pdf" download>
+        <img src="free/creepy-cute-page.png" alt="Free printable coloring page from Creepy Cute: a cat on a pumpkin with friendly ghosts" loading="lazy" width="1190" height="1540">
+      </a>
+      <h3>Creepy Cute</h3>
+      <p class="freenote">The cat keeps watch from the biggest pumpkin while four ghosts light the way home.</p>
+      <div class="acts">
+        <a class="btn buy" href="free/creepy-cute-free-coloring-page.pdf" download>Download PDF</a>
+        <a class="btn ghost" href="https://www.amazon.com/dp/B0HX11TY7J" target="_blank" rel="noopener">The whole book</a>
+      </div>
+    </article>
+    <article class="freecard">
+      <a class="preview" href="free/tea-toast-tails-free-coloring-page.pdf" download>
+        <img src="free/tea-toast-tails-free-coloring-page.png" alt="Free printable coloring page from Tea, Toast & Tails: a bear, a rabbit and a cat under one blanket" loading="lazy" width="1190" height="1540">
+      </a>
+      <h3>Tea, Toast &amp; Tails</h3>
+      <p class="freenote">All three friends snuggle under one blanket with a bowl of popcorn.</p>
+      <div class="acts">
+        <a class="btn buy" href="free/tea-toast-tails-free-coloring-page.pdf" download>Download PDF</a>
+        <a class="btn ghost" href="https://www.amazon.com/dp/B0HX17GR68" target="_blank" rel="noopener">The whole book</a>
+      </div>
+    </article>
+    <article class="freecard">
+      <a class="preview" href="free/tortoise-and-hare-free-coloring-page.pdf" download>
+        <img src="free/tortoise-and-hare-free-coloring-page.png" alt="Free printable coloring page from The Tortoise and the Hare: the hare and the tortoise meet" loading="lazy" width="1190" height="1540">
+      </a>
+      <h3>The Tortoise and the Hare</h3>
+      <p class="freenote">All the animals came to watch. The hare and the tortoise meet for the first time.</p>
+      <div class="acts">
+        <a class="btn buy" href="free/tortoise-and-hare-free-coloring-page.pdf" download>Download PDF</a>
+        <a class="btn ghost" href="https://www.amazon.com/dp/B0HWX2VGT2" target="_blank" rel="noopener">The whole book</a>
+      </div>
+    </article>
+    </div>
+    <p class="freetip">Print on US Letter paper at 100% size, black ink only. The same page opens in your browser if you would rather print from there.</p>
   </div>
 
   <h2 class="section">Coming next</h2>
