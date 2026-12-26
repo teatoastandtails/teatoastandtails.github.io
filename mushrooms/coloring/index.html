@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Creepy Cute Mushrooms - Coloring Studio</title>
+<meta name="theme-color" content="#fffaf1">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Coloring Storybooks">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="description" content="Color all 54 pictures from Creepy Cute with your finger. Tap an area to fill it, pinch to zoom, save the picture. No app, no account, no email.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <div class="brand"><strong>Creepy Cute Mushrooms</strong><span>Coloring Studio</span></div>
+  <nav class="pagenav" aria-label="Pictures">
+    <button id="btnPrev" class="navbtn" type="button" aria-label="Previous picture">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg>
+    </button>
+    <button id="pageLabel" class="pagelabel" type="button" aria-haspopup="dialog">1 / 54</button>
+    <button id="btnNext" class="navbtn" type="button" aria-label="Next picture">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+    </button>
+  </nav>
+  <button id="btnHelp" class="helpbtn" type="button" aria-label="How it works">?</button>
+</header>
+
+<main id="stage">
+  <canvas id="paint" width="1275" height="1650" aria-label="Coloring page"></canvas>
+  <div id="loader" class="loader" hidden>Loading picture&hellip;</div>
+  <div id="zoomBadge" class="zoomBadge" hidden>Fit</div>
+  <div id="hint" class="hint">Tap an area to fill it &middot; pinch to zoom &middot; drag to move</div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</main>
+
+<footer class="side">
+  <div class="palette" id="palette" role="group" aria-label="Colors"></div>
+  <div class="tools">
+    <button id="btnEraser" class="tool" aria-pressed="false" title="Eraser">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15.5 12.5 7a2 2 0 0 1 2.8 0l4 4a2 2 0 0 1 0 2.8L14 19H8z"/><path d="M10 19h10"/></svg>
+      <span>Eraser</span>
+    </button>
+    <button id="btnUndo" class="tool" title="Undo">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7 4 12l5 5"/><path d="M4 12h9a5 5 0 0 1 0 10h-2"/></svg>
+      <span>Undo</span>
+    </button>
+    <button id="btnReset" class="tool" title="Reset">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 3-6.2"/><path d="M4 4v5h5"/></svg>
+      <span>Reset</span>
+    </button>
+    <button id="btnSave" class="tool primary" title="Save the picture">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg>
+      <span>Save</span>
+    </button>
+  </div>
+</footer>
+
+<!-- page picker -->
+<div id="sheet" class="sheet" hidden role="dialog" aria-modal="true" aria-label="All pictures">
+  <div class="sheetInner">
+    <div class="sheetHead">
+      <strong>All 54 pictures</strong>
+      <button id="sheetClose" class="sheetClose" type="button">Close</button>
+    </div>
+    <div class="sheetGrid" id="sheetGrid"></div>
+  </div>
+</div>
+
+<!-- how it works -->
+<div id="howto" class="howto" hidden role="dialog" aria-modal="true" aria-label="How it works">
+  <div class="howtoCard">
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li>
+        <span class="art art1" aria-hidden="true">
+          <i style="background:#FF7BAC"></i><i style="background:#FFD93D"></i><i style="background:#4FC3F7"></i>
+        </span>
+        <b>Pick a colour</b>
+        <small>Tap a dot at the bottom of the screen.</small>
+      </li>
+      <li>
+        <span class="art art2" aria-hidden="true">
+          <svg viewBox="0 0 64 64"><path d="M12 34c0-12 9-20 20-20s20 8 20 20-9 18-20 18S12 46 12 34z" fill="none" stroke="#3b2a24" stroke-width="4" stroke-linejoin="round"/><circle class="filldot" cx="32" cy="34" r="13" fill="#FFD93D"/><circle class="tapdot" cx="32" cy="34" r="3.5" fill="#3b2a24"/></svg>
+        </span>
+        <b>Tap an area</b>
+        <small>It fills up to the lines. Nothing spills over.</small>
+      </li>
+      <li>
+        <span class="art art3" aria-hidden="true">
+          <svg viewBox="0 0 64 64"><rect x="14" y="8" width="36" height="44" rx="5" fill="#fff" stroke="#3b2a24" stroke-width="4"/><path class="arrow" d="M32 20v14M26 28l6 6 6-6" fill="none" stroke="#FF7BAC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 44h20" stroke="#FF7BAC" stroke-width="4" stroke-linecap="round"/></svg>
+        </span>
+        <b>Save the picture</b>
+        <small>Save sends it to your phone, ready to share.</small>
+      </li>
+    </ol>
+    <p class="tip">Pinch to zoom in on small shapes. There are 54 pictures behind the page number at the top.</p>
+    <button id="howtoGo" class="howtoGo" type="button">Start coloring</button>
+    <button id="howtoSkip" class="howtoSkip" type="button">Skip</button>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
