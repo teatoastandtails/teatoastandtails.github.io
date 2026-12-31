@@ -1,0 +1,19 @@
+{
+  "name": "Bold and Easy Valentine's Day - Coloring Studio",
+  "short_name": "Valentine",
+  "description": "Color every picture from Kareem Elgamal's Bold and Easy Valentine's Day with your finger. No app, no account, no email.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fffaf1",
+  "theme_color": "#fffaf1",
+  "icons": [
+    {
+      "src": "icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
